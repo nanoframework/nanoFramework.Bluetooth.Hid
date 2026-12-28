@@ -46,9 +46,9 @@
       },
       "nanoFramework.System.Collections": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.39, 2.0.0-preview.39]",
-        "resolved": "2.0.0-preview.39",
-        "contentHash": "opK+xT+RWdydYNbVdHMgmZoRM8ngFmVnYTVVx1VZPKQfPjhUYa5NRnhDT8ixM8PjlDDt/1x/lflAXrszqrS9HA=="
+        "requested": "[2.0.0-preview.42, 2.0.0-preview.42]",
+        "resolved": "2.0.0-preview.42",
+        "contentHash": "GVqe9nN5IrZvQbeCKBt1/L9kh4Ftq9iELoC1rqqnpQ4sGwc+DSDg6hC65qkVDGyAZF2JLqkhwqfG8t5MydD8Ow=="
       },
       "nanoFramework.System.Text": {
         "type": "Direct",
@@ -58,9 +58,9 @@
       },
       "nanoFramework.UnitsNet.Ratio": {
         "type": "Direct",
-        "requested": "[5.77.0-preview.28, 5.77.0-preview.28]",
-        "resolved": "5.77.0-preview.28",
-        "contentHash": "f/g56U+09HguEluLsOc2f4yVJIVcGvXL+N9EP86eKJIz3EPWq4S6tlQLQLFIoatK+PLnPBSgAxfQ5I66ZGhq9w=="
+        "requested": "[5.77.0-preview.29, 5.77.0-preview.29]",
+        "resolved": "5.77.0-preview.29",
+        "contentHash": "aEwe0yL7Yln1nJJDUER3Ihy1Al/xRKEXVYnzZLfKuGicNBLhGfxsI731H3XjkQeU/oMvKFyFOuhU9tzL3TEpJA=="
       },
       "Nerdbank.GitVersioning": {
         "type": "Direct",
