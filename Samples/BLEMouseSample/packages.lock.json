@@ -10,9 +10,9 @@
       },
       "nanoFramework.Device.Bluetooth": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.38, 2.0.0-preview.38]",
-        "resolved": "2.0.0-preview.38",
-        "contentHash": "qsuedUnjlPcfQOTNBYvfZd5mVyYDtosZQhhydrxeRUnFWhVS6vXKwYsZxt4NINT0xQFRoEBw9iU8NdRFrFP4zA=="
+        "requested": "[2.0.0-preview.39, 2.0.0-preview.39]",
+        "resolved": "2.0.0-preview.39",
+        "contentHash": "NIEgcnGaJzlx4jooxCVhB8Exy3ydcmmUzM53KdTEc4pSqjeOm81lNB80UJx1WVONQ6NZOkptNxcnfjKM3XbjDg=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",
